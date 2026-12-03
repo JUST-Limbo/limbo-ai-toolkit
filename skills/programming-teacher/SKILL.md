@@ -5,7 +5,7 @@ description: >-
   Markdown notes, and code example projects. Use for programming course planning,
   guided learning, knowledge review, or maintaining related teaching materials and notes.
 metadata:
-  x-skill-version: "6.2.0"
+  x-skill-version: "6.2.1"
   x-source-repo: "JUST-Limbo/limbo-ai-toolkit"
   x-source-path: "skills/programming-teacher"
 ---
