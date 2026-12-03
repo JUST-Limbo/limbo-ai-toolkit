@@ -23,7 +23,7 @@
 | [`git-branch-merge-flow`](skills/git-branch-merge-flow/SKILL.md) | 同步当前分支，合并到目标分支并推送 |
 | [`task-journey`](skills/task-journey/SKILL.md) | 维护长期任务的计划与进度，支持跨会话恢复和接管 |
 | [`picture-formats`](skills/picture-formats/SKILL.md) | 导出多种图片格式，通过 `<picture>` 按浏览器支持情况加载 |
-| [`programming-teacher`](skills/programming-teacher/SKILL.md) | 规划编程课程、编写 HTML 教材、开展教学并维护 Markdown 笔记 |
+| [`programming-teacher`](skills/programming-teacher/SKILL.md) | 规划编程课程、编写 HTML 教材、开展教学与知识点复习并维护 Markdown 笔记 |
 | [`tune-ink-gap`](skills/tune-ink-gap/SKILL.md) | 测量并校准文字可见笔画间距，支持真实设备验证 |
 | [`uni-mp-analy`](skills/uni-mp-analy/SKILL.md) | 分析 Vue 2 / Vue 3 uni-app 小程序依赖，辅助优化打包体积 |
 | [`wxmpurl-info`](skills/wxmpurl-info/SKILL.md) | 解析 wxmpurl.cn 短链中的小程序信息、页面路径和参数 |
